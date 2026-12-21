@@ -1,0 +1,11 @@
+# ella-fletcher-builds local ignores (4d136a)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.mypy_cache/
